@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Product Grid</title>
+<style>
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+body {
+    
+font-family: Arial, sans-serif;
+background-color: #f8f9fa;
+color: #222;
+padding: 40px 20px;
+}
+.container {
+max-width: 1200px;
+margin: 0 auto;
+}
+h1 {
+text-align: center;
+font-size: 24px;
+margin-bottom: 30px;
+color: #111;
+}
+.product-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+gap: 20px;
+}
+.product-card {
+background-color: #fff;
+border-radius: 8px;
+padding: 25px 20px;
+text-align: center;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.product-card:hover {
+transform: translateY(-4px);
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+.product-card img {
+max-width: 100%;
+height: auto;
+margin-bottom: 15px;
+display: inline-block;
+}
+.product-card h2 {
+font-size: 16px;
+font-weight: bold;
+margin-bottom: 10px;
+color: #111;
+}
+.product-card p {
+font-size: 13px;
+color: #666;
+margin-bottom: 12px;
+line-height: 1.4;
+}
+.product-card .price {
+font-size: 14px;
+font-weight: bold;
+color: #222;
+}
+</style>
+</head>
+<body>
+    <h2></h2>Student Details</h2>
+
+    <p><b>Name:</b> Ayush Singh</p>
+    <p><b>Admission No:</b> 2026B01011011</p>
+    <p><b>Branch:</b> CSE-5</p>
+<div class="container">
+<h1>Responsive Product Grid</h1>
+<div class="product-grid">
+<div class="product-card">
+<img src="https://th.bing.com/th/id/OIP.bvtAvKp7ytiA6LP5-
+JzbxQHaNK?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Product 1">
+<h2>Product 1</h2>
+<p>High-quality item with great features.</p>
+<div class="price">&#8377;499</div>
+</div>
+<div class="product-card">
+<img src="https://th.bing.com/th/id/OIP.bvtAvKp7ytiA6LP5-
+JzbxQHaNK?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Product 2">
+<h2>Product 2</h2>
+<p>Durable and stylish for daily use.</p>
+<div class="price">&#8377;799</div>
+</div>
+<div class="product-card">
+<img src="https://th.bing.com/th/id/OIP.bvtAvKp7ytiA6LP5-
+JzbxQHaNK?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Product 3">
+<h2>Product 3</h2>
+<p>Lightweight and comfortable.</p>
+<div class="price">&#8377;1,299</div>
+</div>
+<div class="product-card">
+<img src="https://th.bing.com/th/id/OIP.bvtAvKp7ytiA6LP5-
+JzbxQHaNK?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Product 4">
+<h2>Product 4</h2>
+<p>Trendy design with premium quality.</p>
+<div class="price">&#8377;999</div>
+</div>
+</div>
+</div>
+</body>
+</html>
